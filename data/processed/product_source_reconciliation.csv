@@ -1,0 +1,313 @@
+product_id,product_name,source_status,category_clean,unit_price_raw,catalog_price_raw,price_outlier,in_stock_units
+1,Black Camera,both,Electronics,433.54,440.6266121,False,270.0
+2,Maintain Laptop,both,Electronics,807.37,794.805649,False,16.0
+3,Start Accessorie,both,Electronics,978.72,1009.666084,False,91.0
+4,Movement Headphone,database_only,Electronics,17.97,,False,
+5,Yeah Smartphone,both,Electronics,503.34,524.4491334,False,161.0
+6,Important Laptop,database_only,Electronics,531.19,,False,
+7,Beyond Accessorie,both,Electronics,357.42,359.0951032,False,104.0
+8,Plant Smartphone,both,Electronics,295.82,289.9942268,False,489.0
+9,Right Laptop,both,Electronics,66.57,67.34849674,False,5.0
+10,After Laptop,both,Electronics,309.24,306.0290641,False,474.0
+11,Change Smartphone,both,Electronics,216.27,218.1639876,False,46.0
+12,Get Smartphone,both,Electronics,156.75,163.4162311,False,238.0
+13,Support Headphone,database_only,Electronics,152.16,,False,
+14,Find Headphone,both,Electronics,90.93,90.07089876,False,12.0
+15,Sea Headphone,both,Electronics,536.46,535.3471062,False,50.0
+16,Yes Smartphone,database_only,Electronics,245.66,,False,
+17,Light Laptop,database_only,Electronics,953.82,,False,
+18,Rest Camera,both,Electronics,35.67,36.71729099,False,423.0
+19,Improve Smartphone,both,Electronics,727.02,750.2348585,False,23.0
+20,Arm Accessorie,both,Electronics,548.49,545.4342393,False,182.0
+21,Right Camera,both,Electronics,614.24,611.6941328,False,216.0
+22,Scientist Smartphone,both,Electronics,205.71,215.6565757,False,461.0
+23,Cost Headphone,both,Electronics,235.35,231.5483636,False,39.0
+24,Concern Headphone,both,Electronics,696.97,731.2565639,False,55.0
+25,Protect Headphone,both,Electronics,282.92,284.636652,False,132.0
+26,Agent Laptop,both,Electronics,259.69,268.0334597,False,364.0
+27,Into Laptop,database_only,Electronics,686.85,,False,
+28,Series Accessorie,both,Electronics,749.19,745.7388174,False,402.0
+29,Pressure Accessorie,both,Electronics,103.82,103.4328794,False,251.0
+30,Hospital Laptop,both,Electronics,477.17,497.3163966,False,118.0
+31,Wide Laptop,both,Electronics,976.57,970.2493795,False,430.0
+32,East Smartphone,database_only,Electronics,338.4,,False,
+33,Forward Accessorie,both,Electronics,217.73,216.2887005,False,298.0
+34,Television Laptop,both,Electronics,399.8,402.1468959,False,335.0
+35,Wide Camera,both,Electronics,425.48,425.7704406,False,358.0
+36,Work Smartphone,both,Electronics,749.87,763.1303291,False,393.0
+37,Executive Laptop,both,Electronics,608.8,601.214991,False,100.0
+38,Say Camera,both,Electronics,364.99,374.7309455,False,94.0
+39,Yeah Laptop,both,Electronics,412.64,415.5124779,False,428.0
+40,Because Laptop,both,Electronics,171.89,170.7461699,False,309.0
+41,Rest Smartphone,both,Electronics,376.48,389.3389566,False,399.0
+42,Cost Camera,both,Electronics,328.75,328.9554123,False,180.0
+43,A Laptop,database_only,Electronics,97.72,,False,
+44,Walk Camera,both,Electronics,6.81,6.958194713,False,196.0
+45,Beautiful Camera,database_only,Electronics,511.39,,False,
+46,Reflect Laptop,both,Electronics,397.56,395.9490443,False,415.0
+47,Central Camera,both,Electronics,513.39,520.2695278,False,348.0
+48,Court Camera,both,Electronics,231.62,229.2605353,False,186.0
+49,Left Laptop,database_only,Electronics,850.7,,False,
+50,Wear Headphone,both,Electronics,240.1,247.643633,False,278.0
+51,Former Cookware,both,Home & Kitchen,863.34,887.9242481,False,332.0
+52,Still Cookware,both,Home & Kitchen,12.48,12.74501558,False,248.0
+53,Student Decor,both,Home & Kitchen,192.38,198.3746522,False,369.0
+54,We Decor,both,Home & Kitchen,679.71,680.0610503,False,466.0
+55,Others Cookware,both,Home & Kitchen,395.52,400.677997,False,207.0
+56,Heavy Appliance,both,Home & Kitchen,186.07,184.5346293,False,120.0
+57,Try Cookware,both,Home & Kitchen,510.39,517.4992424,False,497.0
+58,Artist Appliance,database_only,Home & Kitchen,87.55,,False,
+59,Action Furniture,both,Home & Kitchen,287.12,292.1959487,False,69.0
+60,Coach Furniture,both,Home & Kitchen,148.68,154.7891224,False,375.0
+61,Trade Appliance,database_only,Home & Kitchen,512.76,,False,
+62,Key Furniture,both,Home & Kitchen,244.7,251.02143,False,411.0
+63,Song Appliance,both,Home & Kitchen,430.39,432.9974634,False,130.0
+64,Task Appliance,both,Home & Kitchen,29.71,29.66122079,False,159.0
+65,Scene Appliance,database_only,Home & Kitchen,460.75,,False,
+66,Wide Cookware,both,Home & Kitchen,447.18,455.47074,False,170.0
+67,Apply Furniture,both,Home & Kitchen,355.8,362.9422729,False,447.0
+68,Bar Appliance,both,Home & Kitchen,133.13,139.012892,False,229.0
+69,Front Decor,both,Home & Kitchen,274.11,280.4666181,False,363.0
+70,Bring Furniture,database_only,Home & Kitchen,402.01,,False,
+71,Green Furniture,database_only,Home & Kitchen,362.18,,False,
+72,Difficult Cookware,both,Home & Kitchen,286.08,295.7757315,False,142.0
+73,Travel Appliance,both,Home & Kitchen,346.78,349.9085247,False,485.0
+74,Serve Appliance,both,Home & Kitchen,171.2,171.7813076,False,434.0
+75,Wonder Decor,both,Home & Kitchen,299.66,296.4010967,False,38.0
+76,Cover Furniture,both,Home & Kitchen,938.11,982.7733586,False,21.0
+77,What Furniture,both,Home & Kitchen,103.53,105.5021692,False,88.0
+78,Unit Cookware,both,Home & Kitchen,213.82,224.3683756,False,439.0
+79,Hand Furniture,both,Home & Kitchen,308.93,318.4662083,False,492.0
+80,Success Furniture,both,Home & Kitchen,166.05,164.4073828,False,317.0
+81,Real Furniture,both,Home & Kitchen,779.01,816.5676179,False,401.0
+82,Rich Furniture,both,Home & Kitchen,235.49,246.7716425,False,97.0
+83,Rich Furniture,both,Home & Kitchen,243.1,247.6287634,False,422.0
+84,Per Cookware,both,Home & Kitchen,43.2,44.5928366,False,439.0
+85,Event Furniture,both,Home & Kitchen,530.7,528.7643611,False,39.0
+86,Less Decor,both,Home & Kitchen,443.6,442.4897787,False,263.0
+87,Property Furniture,both,Home & Kitchen,564.0,554.9187803,False,454.0
+88,Voice Decor,both,Home & Kitchen,275.21,281.3733387,False,308.0
+89,Prepare Cookware,both,Home & Kitchen,247.06,256.9762802,False,78.0
+90,Group Furniture,both,Home & Kitchen,219.22,220.234977,False,393.0
+91,Almost Decor,both,Home & Kitchen,369.86,366.3209259,False,268.0
+92,Left Furniture,both,Home & Kitchen,148.78,152.0647821,False,449.0
+93,Fear Appliance,both,Home & Kitchen,98.57,98.58708896,False,398.0
+94,Animal Appliance,database_only,Home & Kitchen,514.73,,False,
+95,They Appliance,both,Home & Kitchen,711.68,735.5585469,False,154.0
+96,Mind Decor,database_only,Home & Kitchen,682.77,,False,
+97,Black Appliance,both,Home & Kitchen,628.48,648.7542798,False,465.0
+98,Southern Appliance,both,Home & Kitchen,71.96,72.21614071,False,57.0
+99,Level Decor,both,Home & Kitchen,496.87,488.0001471,False,213.0
+100,Sea Appliance,both,Home & Kitchen,283.25,295.9245531,False,350.0
+101,Cut Women,both,Apparel,488.42,484.7227078,False,411.0
+102,Three Women,both,Apparel,396.98,411.0003644,False,325.0
+103,Carry Women,both,Apparel,456.96,479.6784875,False,166.0
+104,Major Men,both,Apparel,957.31,960.3801244,False,498.0
+105,Physical Footwear,both,Apparel,375.87,393.669437,False,4.0
+106,Oil Footwear,both,Apparel,150.04,148.5462139,False,473.0
+107,Appear Women,database_only,Apparel,963.92,,False,
+108,Word Men,both,Apparel,378.75,386.5048031,False,49.0
+109,Health Footwear,database_only,Apparel,59.23,,False,
+110,Section Footwear,both,Apparel,52.92,54.25467172,False,73.0
+111,Situation Men,both,Apparel,227.31,227.5777432,False,311.0
+112,Performance Women,both,Apparel,10.73,10.9172281,False,378.0
+113,Represent Kid,both,Apparel,55.28,56.01481192,False,357.0
+114,History Kid,both,Apparel,23.97,23.52326971,False,220.0
+115,Quickly Footwear,both,Apparel,251.88,261.5945387,False,80.0
+116,Ahead Men,both,Apparel,862.37,852.3685931,False,314.0
+117,White Men,both,Apparel,567.69,561.7868954,False,314.0
+118,During Men,both,Apparel,611.17,639.8421866,False,82.0
+119,Reflect Kid,both,Apparel,519.85,529.6271338,False,268.0
+120,Society Kid,both,Apparel,146.96,151.6725413,False,220.0
+121,Themselves Footwear,database_only,Apparel,183.38,,False,
+122,Attorney Men,database_only,Apparel,607.34,,False,
+123,Anything Footwear,both,Apparel,840.94,859.7605111,False,384.0
+124,Act Kid,database_only,Apparel,640.23,,False,
+125,Increase Women,both,Apparel,584.13,597.0400166,False,276.0
+126,Field Men,both,Apparel,240.49,245.6379187,False,178.0
+127,Research Footwear,both,Apparel,111.4,115.4229515,False,6.0
+128,Pretty Kid,both,Apparel,686.4,702.3504557,False,296.0
+129,Direction Kid,database_only,Apparel,492.47,,False,
+130,Fly Kid,both,Apparel,454.11,458.6484361,False,154.0
+131,Spring Kid,both,Apparel,797.13,792.9797956,False,128.0
+132,Set Men,both,Apparel,299.38,298.5290786,False,306.0
+133,Actually Kid,both,Apparel,479.79,492.3708139,False,284.0
+134,Democrat Kid,both,Apparel,541.79,565.7704621,False,408.0
+135,Road Women,both,Apparel,550.83,562.8520296,False,106.0
+136,Watch Footwear,both,Apparel,974.39,963.6329177,False,458.0
+137,Particular Kid,both,Apparel,316.92,314.8617833,False,259.0
+138,By Kid,both,Apparel,54.35,55.88621139,False,457.0
+139,About Men,both,Apparel,835.42,859.9126807,False,249.0
+140,Fall Footwear,database_only,Apparel,500.02,,False,
+141,Happen Men,both,Apparel,251.45,248.8757206,False,203.0
+142,Card Footwear,both,Apparel,717.32,741.6584388,False,126.0
+143,Writer Women,both,Apparel,421.93,422.0365074,False,253.0
+144,Almost Women,both,Apparel,299.76,306.7918372,False,183.0
+145,Unit Men,both,Apparel,61.15,61.25201776,False,435.0
+146,Difficult Women,both,Apparel,443.54,463.1309501,False,128.0
+147,Later Women,both,Apparel,517.03,518.5255402,False,388.0
+148,Answer Women,both,Apparel,304.48,305.3394245,False,269.0
+149,Move Kid,both,Apparel,382.77,384.0998255,False,447.0
+150,Population Kid,database_only,Apparel,182.12,,False,
+151,Say Fitnes,both,Sports & Outdoors,625.19,632.8354401,False,383.0
+152,Soon Camping,both,Sports & Outdoors,910.86,894.9195914,False,160.0
+153,Feel Cycling,both,Sports & Outdoors,530.38,535.4187334,False,182.0
+154,Attack Cycling,both,Sports & Outdoors,115.68,116.3723974,False,334.0
+155,Away Camping,both,Sports & Outdoors,607.36,630.5594499,False,218.0
+156,Occur Camping,both,Sports & Outdoors,372.8,366.2767714,False,266.0
+157,First Camping,both,Sports & Outdoors,701.5,697.4723825,False,452.0
+158,Produce Cycling,both,Sports & Outdoors,282.03,280.5854828,False,331.0
+159,Positive Camping,both,Sports & Outdoors,818.3,856.9355006,False,71.0
+160,Where Camping,both,Sports & Outdoors,150.1,147.4159253,False,356.0
+161,Between Fitnes,both,Sports & Outdoors,68.77,69.1788233,False,329.0
+162,Do Team Sport,both,Sports & Outdoors,126.53,124.84168,False,307.0
+163,Ready Cycling,both,Sports & Outdoors,598.68,603.0760213,False,408.0
+164,Great Team Sport,both,Sports & Outdoors,446.58,467.6689038,False,443.0
+165,Up Cycling,both,Sports & Outdoors,605.76,611.695561,False,271.0
+166,Power Fitnes,both,Sports & Outdoors,278.38,289.6389051,False,212.0
+167,Practice Fitnes,database_only,Sports & Outdoors,39.88,,False,
+168,Wait Camping,both,Sports & Outdoors,649.6,672.1462586,False,140.0
+169,Contain Cycling,database_only,Sports & Outdoors,458.05,,False,
+170,Offer Team Sport,database_only,Sports & Outdoors,723.66,,False,
+171,Her Camping,database_only,Sports & Outdoors,14.73,,False,
+172,Half Team Sport,both,Sports & Outdoors,104.56,105.5451084,False,91.0
+173,Soon Fitnes,both,Sports & Outdoors,587.7,600.8140569,False,495.0
+174,Social Cycling,both,Sports & Outdoors,864.84,871.8397389,False,37.0
+175,Either Fitnes,both,Sports & Outdoors,600.57,623.7110186,False,41.0
+176,Where Cycling,database_only,Sports & Outdoors,199.39,,False,
+177,Hour Camping,both,Sports & Outdoors,156.12,157.9203984,False,394.0
+178,Rich Cycling,both,Sports & Outdoors,563.12,567.6808338,False,74.0
+179,Our Camping,both,Sports & Outdoors,478.65,487.1382294,False,50.0
+180,Grow Team Sport,both,Sports & Outdoors,843.45,867.7334169,False,454.0
+181,Choice Team Sport,both,Sports & Outdoors,37.18,37.2778559,False,38.0
+182,Answer Fitnes,both,Sports & Outdoors,500.91,492.0578755,False,457.0
+183,High Camping,database_only,Sports & Outdoors,942.96,,False,
+184,Important Cycling,database_only,Sports & Outdoors,278.4,,False,
+185,Avoid Camping,both,Sports & Outdoors,582.19,588.7853424,False,199.0
+186,Along Fitnes,both,Sports & Outdoors,290.81,286.6127164,False,364.0
+187,Artist Team Sport,both,Sports & Outdoors,127.57,126.1904695,False,227.0
+188,Involve Fitnes,both,Sports & Outdoors,550.0,540.8990538,False,129.0
+189,Message Team Sport,database_only,Sports & Outdoors,24.7,,False,
+190,Over Cycling,both,Sports & Outdoors,707.42,702.2435914,False,216.0
+191,Yeah Camping,both,Sports & Outdoors,457.7,476.2062035,False,347.0
+192,Participant Camping,both,Sports & Outdoors,697.79,698.5602671,False,345.0
+193,Add Camping,both,Sports & Outdoors,351.11,361.5462871,False,106.0
+194,Quickly Fitnes,database_only,Sports & Outdoors,222.76,,False,
+195,After Fitnes,both,Sports & Outdoors,132.26,130.5676399,False,340.0
+196,Information Cycling,both,Sports & Outdoors,518.75,544.1892626,False,30.0
+197,Own Camping,both,Sports & Outdoors,538.79,552.9192534,False,74.0
+198,Later Cycling,both,Sports & Outdoors,266.02,265.6721168,False,134.0
+199,Yes Fitnes,both,Sports & Outdoors,51.0,53.31193254,False,62.0
+200,White Fitnes,both,Sports & Outdoors,533.81,536.4790789,False,55.0
+201,When Supplement,both,Beauty & Health,567.68,589.8946433,False,52.0
+202,Thank Skincare,both,Beauty & Health,514.85,528.8838586,False,75.0
+203,Officer Skincare,database_only,Beauty & Health,431.09,,False,
+204,Artist Supplement,both,Beauty & Health,578.66,579.5108486,False,181.0
+205,Back Haircare,both,Beauty & Health,367.74,363.9341342,False,401.0
+206,Office Skincare,both,Beauty & Health,612.54,617.8947184,False,394.0
+207,Impact Haircare,both,Beauty & Health,518.71,518.3505358,False,9.0
+208,Series Skincare,both,Beauty & Health,260.07,258.1701289,False,61.0
+209,Leg Skincare,both,Beauty & Health,797.01,816.3223287,False,140.0
+210,Me Haircare,both,Beauty & Health,177.09,185.6791824,False,234.0
+211,Everyone Skincare,both,Beauty & Health,943.9,930.3826516,False,235.0
+212,Another Personal Care,database_only,Beauty & Health,445.65,,False,
+213,Star Supplement,both,Beauty & Health,111.83,113.9977771,False,359.0
+214,Safe Skincare,both,Beauty & Health,304.46,307.4321347,False,496.0
+215,Want Supplement,database_only,Beauty & Health,501.1,,False,
+216,Effort Supplement,both,Beauty & Health,492.92,513.4723992,False,11.0
+217,Measure Skincare,both,Beauty & Health,479.18,486.4597418,False,90.0
+218,Month Supplement,both,Beauty & Health,127.17,128.2295219,False,455.0
+219,Example Supplement,both,Beauty & Health,211.99,212.3521718,False,283.0
+220,Run Skincare,both,Beauty & Health,475.38,471.152263,False,207.0
+221,Response Haircare,both,Beauty & Health,704.75,738.5217014,False,292.0
+222,Car Supplement,both,Beauty & Health,264.61,274.0224199,False,3.0
+223,Sense Supplement,both,Beauty & Health,57.85,58.86542646,False,492.0
+224,Voice Skincare,both,Beauty & Health,23.12,23.1087399,False,49.0
+225,Discover Skincare,both,Beauty & Health,939.11,960.5835774,False,129.0
+226,Recognize Skincare,both,Beauty & Health,211.98,218.0682579,False,221.0
+227,Daughter Supplement,both,Beauty & Health,192.19,195.6050644,False,301.0
+228,Over Skincare,both,Beauty & Health,162.75,163.4899034,False,467.0
+229,Thus Skincare,both,Beauty & Health,690.53,691.5817409,False,383.0
+230,Fight Supplement,both,Beauty & Health,829.69,853.2213475,False,261.0
+231,Food Personal Care,both,Beauty & Health,410.59,403.0149052,False,44.0
+232,Partner Personal Care,both,Beauty & Health,71.83,73.96191404,False,59.0
+233,Say Haircare,both,Beauty & Health,82.49,85.11124673,False,106.0
+234,House Skincare,both,Beauty & Health,486.72,496.8041706,False,422.0
+235,Training Personal Care,both,Beauty & Health,370.09,370.7166499,False,477.0
+236,Down Haircare,both,Beauty & Health,55.21,57.25206354,False,218.0
+237,Against Skincare,database_only,Beauty & Health,335.88,,False,
+238,Able Haircare,both,Beauty & Health,192.17,195.3313822,False,35.0
+239,Increase Haircare,both,Beauty & Health,517.8,513.2767912,False,386.0
+240,Military Supplement,both,Beauty & Health,555.47,559.5904549,False,223.0
+241,Low Personal Care,both,Beauty & Health,306.12,314.0200975,False,398.0
+242,Huge Personal Care,both,Beauty & Health,166.1,166.7208233,False,281.0
+243,Son Personal Care,both,Beauty & Health,746.93,743.2310143,False,467.0
+244,Thus Supplement,both,Beauty & Health,263.25,263.595536,False,58.0
+245,Throughout Personal Care,both,Beauty & Health,11506.5,11782.86461,True,354.0
+246,Close Personal Care,both,Beauty & Health,574.84,586.1040412,False,339.0
+247,Good Haircare,both,Beauty & Health,708.26,720.4388418,False,359.0
+248,Generation Haircare,both,Beauty & Health,75.61,77.34200074,False,137.0
+249,Across Skincare,both,Beauty & Health,682.27,700.189768,False,129.0
+250,Discover Haircare,both,Beauty & Health,8284.0,8289.762318,True,245.0
+251,College Fiction,both,Books & Media,439.11,438.5662038,False,34.0
+252,Property Non-Fiction,both,Books & Media,274.43,284.5381628,False,443.0
+253,Happen Fiction,both,Books & Media,621.95,611.3149296,False,232.0
+254,Them Children,both,Books & Media,286.86,294.0105313,False,261.0
+255,Activity Non-Fiction,both,Books & Media,249.2,254.3217637,False,198.0
+256,Baby Non-Fiction,both,Books & Media,537.93,528.6649475,False,114.0
+257,Minute Children,both,Books & Media,8.4,8.447087065,False,434.0
+258,Difference Fiction,both,Books & Media,626.09,623.0426171,False,413.0
+259,Hundred Fiction,database_only,Books & Media,533.22,,False,
+260,Form Media,both,Books & Media,619.66,620.0114628,False,185.0
+261,Especially Fiction,both,Books & Media,429.63,430.3677909,False,54.0
+262,Case Media,database_only,Books & Media,214.85,,False,
+263,Way Media,database_only,Books & Media,222.36,,False,
+264,Include Non-Fiction,both,Books & Media,16.2,16.13297978,False,91.0
+265,Create Non-Fiction,both,Books & Media,839.64,835.8181287,False,321.0
+266,Feeling Non-Fiction,both,Books & Media,110.99,115.1127186,False,198.0
+267,Born Fiction,both,Books & Media,253.7,251.739429,False,371.0
+268,Machine Media,both,Books & Media,23.79,24.40864115,False,214.0
+269,Note Non-Fiction,both,Books & Media,603.81,609.6404696,False,404.0
+270,Environmental Non-Fiction,both,Books & Media,34872.0,34712.3703,True,16.0
+271,Create Children,both,Books & Media,756.22,791.2298781,False,283.0
+272,Pass Children,both,Books & Media,5.69,5.657648023,False,422.0
+273,Ask Children,both,Books & Media,560.24,553.4804706,False,85.0
+274,Product Children,both,Books & Media,528.78,522.1918351,False,27.0
+275,Culture Children,both,Books & Media,82.62,84.89791709,False,221.0
+276,Recently Non-Fiction,both,Books & Media,341.21,353.5896929,False,370.0
+277,Your Non-Fiction,database_only,Books & Media,437.32,,False,
+278,Page Fiction,both,Books & Media,402.71,402.7224978,False,176.0
+279,Scientist Non-Fiction,both,Books & Media,226.81,236.7183543,False,209.0
+280,Start Fiction,both,Books & Media,121.8,127.7717479,False,336.0
+281,Citizen Non-Fiction,both,Books & Media,146.98,152.7405162,False,59.0
+282,Discuss Fiction,database_only,Books & Media,280.61,,False,
+283,Strategy Children,both,Books & Media,680.49,694.5366442,False,194.0
+284,Do Fiction,both,Books & Media,228.9,231.5713074,False,303.0
+285,Foot Children,both,Books & Media,667.54,694.8886446,False,124.0
+286,Give Non-Fiction,both,Books & Media,47.93,47.44226212,False,157.0
+287,Total Fiction,both,Books & Media,754.14,752.1836547,False,336.0
+288,Beyond Media,both,Books & Media,515.26,540.4669827,False,161.0
+289,Available Non-Fiction,both,Books & Media,635.36,656.2244441,False,28.0
+290,Administration Children,both,Books & Media,908.96,913.9530302,False,97.0
+291,Since Non-Fiction,both,Books & Media,19.78,19.91295961,False,281.0
+292,Store Fiction,both,Books & Media,425.68,433.5011503,False,196.0
+293,Almost Non-Fiction,both,Books & Media,709.48,718.9819433,False,305.0
+294,Owner Non-Fiction,database_only,Books & Media,141.94,,False,
+295,Among Media,both,Books & Media,139.02,144.6639472,False,365.0
+296,Question Non-Fiction,database_only,Books & Media,361.73,,False,
+297,Want Media,both,Books & Media,89.43,90.73013622,False,423.0
+298,Wait Media,both,Books & Media,238.39,238.5887046,False,281.0
+299,Know Non-Fiction,both,Books & Media,725.08,760.0830796,False,85.0
+300,Those Non-Fiction,both,Books & Media,133.29,133.2625662,False,0.0
+9000,Small Prototype,catalog_only,Books & Media,,38.48,,16.0
+9001,Standard Prototype,catalog_only,Beauty & Health,,97.52,,50.0
+9002,Executive Prototype,catalog_only,Apparel,,47.71,,31.0
+9003,Task Prototype,catalog_only,Sports & Outdoors,,121.02,,30.0
+9004,Growth Prototype,catalog_only,Beauty & Health,,75.01,,8.0
+9005,Suddenly Prototype,catalog_only,Home & Kitchen,,174.9,,46.0
+9006,Individual Prototype,catalog_only,Apparel,,288.34,,11.0
+9007,Leader Prototype,catalog_only,Sports & Outdoors,,107.98,,24.0
+9008,Sign Prototype,catalog_only,Electronics,,274.14,,4.0
+9009,Trial Prototype,catalog_only,Electronics,,141.54,,49.0
+9010,Attention Prototype,catalog_only,Beauty & Health,,157.72,,35.0
+9011,Boy Prototype,catalog_only,Sports & Outdoors,,38.5,,33.0

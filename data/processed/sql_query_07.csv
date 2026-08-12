@@ -1,0 +1,4 @@
+device,session_count,average_session_minutes,average_pages_viewed
+desktop,3494,6.25,4.68
+mobile,3458,6.2,4.65
+tablet,3569,6.09,4.74

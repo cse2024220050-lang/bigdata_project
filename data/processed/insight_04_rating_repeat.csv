@@ -1,0 +1,300 @@
+product_id,average_rating,review_count,purchasing_customers,repeat_customers,repeat_purchase_rate,name,category
+1,4.153846153846154,13,32,0,0.0,Black Camera,Electronics
+2,3.5625,16,37,0,0.0,Maintain Laptop,Electronics
+3,3.6315789473684212,19,32,0,0.0,Start Accessorie,Electronics
+4,4.285714285714286,14,37,3,0.08108108108108109,Movement Headphone,Electronics
+5,3.357142857142857,14,42,0,0.0,Yeah Smartphone,Electronics
+6,4.25,8,34,0,0.0,Important Laptop,Electronics
+7,3.9411764705882355,17,37,0,0.0,Beyond Accessorie,Electronics
+8,3.230769230769231,13,39,0,0.0,Plant Smartphone,Electronics
+9,3.823529411764706,17,40,0,0.0,Right Laptop,Electronics
+10,4.2105263157894735,19,34,0,0.0,After Laptop,Electronics
+11,3.6666666666666665,18,39,0,0.0,Change Smartphone,Electronics
+12,4.1875,16,31,1,0.03225806451612903,Get Smartphone,Electronics
+13,4.444444444444445,9,35,1,0.02857142857142857,Support Headphone,Electronics
+14,3.8666666666666667,15,30,0,0.0,Find Headphone,Electronics
+15,3.9444444444444446,18,49,0,0.0,Sea Headphone,Electronics
+16,3.75,16,40,0,0.0,Yes Smartphone,Electronics
+17,4.090909090909091,11,28,0,0.0,Light Laptop,Electronics
+18,4.0,8,37,0,0.0,Rest Camera,Electronics
+19,4.533333333333333,15,37,0,0.0,Improve Smartphone,Electronics
+20,4.1875,16,37,0,0.0,Arm Accessorie,Electronics
+21,4.5,16,50,0,0.0,Right Camera,Electronics
+22,4.0,16,39,1,0.02564102564102564,Scientist Smartphone,Electronics
+23,3.8,15,37,0,0.0,Cost Headphone,Electronics
+24,4.0,9,30,0,0.0,Concern Headphone,Electronics
+25,3.933333333333333,15,39,1,0.02564102564102564,Protect Headphone,Electronics
+26,4.142857142857143,14,31,0,0.0,Agent Laptop,Electronics
+27,4.0588235294117645,17,35,0,0.0,Into Laptop,Electronics
+28,4.294117647058823,17,36,0,0.0,Series Accessorie,Electronics
+29,3.9444444444444446,18,38,1,0.02631578947368421,Pressure Accessorie,Electronics
+30,3.0,15,31,0,0.0,Hospital Laptop,Electronics
+31,3.9565217391304346,23,29,1,0.034482758620689655,Wide Laptop,Electronics
+32,4.75,8,44,0,0.0,East Smartphone,Electronics
+33,3.7,10,40,0,0.0,Forward Accessorie,Electronics
+34,3.5714285714285716,14,44,1,0.022727272727272728,Television Laptop,Electronics
+35,3.6875,16,35,0,0.0,Wide Camera,Electronics
+36,4.066666666666666,15,38,0,0.0,Work Smartphone,Electronics
+37,4.153846153846154,13,30,0,0.0,Executive Laptop,Electronics
+38,4.222222222222222,9,32,1,0.03125,Say Camera,Electronics
+39,4.083333333333333,12,31,0,0.0,Yeah Laptop,Electronics
+40,4.125,16,36,0,0.0,Because Laptop,Electronics
+41,3.411764705882353,17,32,1,0.03125,Rest Smartphone,Electronics
+42,3.923076923076923,13,22,0,0.0,Cost Camera,Electronics
+43,4.166666666666667,12,35,1,0.02857142857142857,A Laptop,Electronics
+44,2.9,10,34,0,0.0,Walk Camera,Electronics
+45,3.7777777777777777,18,32,0,0.0,Beautiful Camera,Electronics
+47,4.25,8,41,1,0.024390243902439025,Central Camera,Electronics
+48,3.9166666666666665,12,32,0,0.0,Court Camera,Electronics
+49,4.0,7,33,0,0.0,Left Laptop,Electronics
+50,3.5714285714285716,14,42,0,0.0,Wear Headphone,Electronics
+51,4.066666666666666,15,34,0,0.0,Former Cookware,Home & Kitchen
+52,4.0,14,41,1,0.024390243902439025,Still Cookware,Home & Kitchen
+53,3.9411764705882355,17,39,0,0.0,Student Decor,Home & Kitchen
+54,4.294117647058823,17,31,0,0.0,We Decor,Home & Kitchen
+55,3.8461538461538463,13,33,0,0.0,Others Cookware,Home & Kitchen
+56,4.133333333333334,15,30,0,0.0,Heavy Appliance,Home & Kitchen
+57,4.214285714285714,14,40,0,0.0,Try Cookware,Home & Kitchen
+58,3.8666666666666667,15,34,0,0.0,Artist Appliance,Home & Kitchen
+59,4.066666666666666,15,36,0,0.0,Action Furniture,Home & Kitchen
+60,4.375,8,37,0,0.0,Coach Furniture,Home & Kitchen
+61,3.9375,16,29,0,0.0,Trade Appliance,Home & Kitchen
+62,4.136363636363637,22,46,0,0.0,Key Furniture,Home & Kitchen
+63,4.214285714285714,14,33,1,0.030303030303030304,Song Appliance,Home & Kitchen
+64,3.625,8,48,0,0.0,Task Appliance,Home & Kitchen
+65,3.533333333333333,15,39,1,0.02564102564102564,Scene Appliance,Home & Kitchen
+66,4.4,15,36,0,0.0,Wide Cookware,Home & Kitchen
+67,4.181818181818182,11,36,0,0.0,Apply Furniture,Home & Kitchen
+68,4.0,20,43,1,0.023255813953488372,Bar Appliance,Home & Kitchen
+69,3.3333333333333335,9,44,1,0.022727272727272728,Front Decor,Home & Kitchen
+70,3.5,10,35,0,0.0,Bring Furniture,Home & Kitchen
+71,4.133333333333334,15,43,1,0.023255813953488372,Green Furniture,Home & Kitchen
+72,4.333333333333333,12,55,0,0.0,Difficult Cookware,Home & Kitchen
+73,4.166666666666667,18,39,0,0.0,Travel Appliance,Home & Kitchen
+74,3.7142857142857144,14,38,1,0.02631578947368421,Serve Appliance,Home & Kitchen
+75,4.115384615384615,26,33,1,0.030303030303030304,Wonder Decor,Home & Kitchen
+76,3.7142857142857144,14,25,0,0.0,Cover Furniture,Home & Kitchen
+77,4.166666666666667,12,25,0,0.0,What Furniture,Home & Kitchen
+78,3.875,8,37,0,0.0,Unit Cookware,Home & Kitchen
+79,3.888888888888889,9,23,0,0.0,Hand Furniture,Home & Kitchen
+80,4.0,7,47,0,0.0,Success Furniture,Home & Kitchen
+81,3.769230769230769,13,37,1,0.02702702702702703,Real Furniture,Home & Kitchen
+82,4.0,8,47,1,0.02127659574468085,Rich Furniture,Home & Kitchen
+83,4.2,25,41,0,0.0,Rich Furniture,Home & Kitchen
+84,4.083333333333333,12,28,0,0.0,Per Cookware,Home & Kitchen
+85,3.4444444444444446,9,36,0,0.0,Event Furniture,Home & Kitchen
+86,4.052631578947368,19,46,1,0.021739130434782608,Less Decor,Home & Kitchen
+87,3.9,10,37,0,0.0,Property Furniture,Home & Kitchen
+88,2.8333333333333335,6,42,0,0.0,Voice Decor,Home & Kitchen
+89,3.1,10,37,0,0.0,Prepare Cookware,Home & Kitchen
+90,4.461538461538462,13,36,1,0.027777777777777776,Group Furniture,Home & Kitchen
+91,3.933333333333333,15,38,0,0.0,Almost Decor,Home & Kitchen
+92,4.222222222222222,9,34,0,0.0,Left Furniture,Home & Kitchen
+93,4.125,16,39,1,0.02564102564102564,Fear Appliance,Home & Kitchen
+94,4.111111111111111,9,32,0,0.0,Animal Appliance,Home & Kitchen
+95,3.7916666666666665,24,39,0,0.0,They Appliance,Home & Kitchen
+96,3.4444444444444446,18,44,1,0.022727272727272728,Mind Decor,Home & Kitchen
+97,4.0625,16,46,0,0.0,Black Appliance,Home & Kitchen
+98,4.2727272727272725,11,37,0,0.0,Southern Appliance,Home & Kitchen
+99,4.166666666666667,18,32,0,0.0,Level Decor,Home & Kitchen
+100,3.8181818181818183,22,37,0,0.0,Sea Appliance,Home & Kitchen
+101,3.6666666666666665,15,35,0,0.0,Cut Women,Apparel
+102,3.642857142857143,14,39,1,0.02564102564102564,Three Women,Apparel
+103,3.7142857142857144,14,39,0,0.0,Carry Women,Apparel
+104,3.769230769230769,13,35,0,0.0,Major Men,Apparel
+105,3.888888888888889,9,35,0,0.0,Physical Footwear,Apparel
+106,3.736842105263158,19,46,0,0.0,Oil Footwear,Apparel
+107,4.333333333333333,6,36,0,0.0,Appear Women,Apparel
+108,4.294117647058823,17,39,0,0.0,Word Men,Apparel
+109,3.3846153846153846,13,34,0,0.0,Health Footwear,Apparel
+110,4.3,10,27,0,0.0,Section Footwear,Apparel
+111,3.230769230769231,13,33,0,0.0,Situation Men,Apparel
+112,4.142857142857143,7,38,0,0.0,Performance Women,Apparel
+113,3.375,8,39,0,0.0,Represent Kid,Apparel
+114,4.1,10,38,1,0.02631578947368421,History Kid,Apparel
+115,3.6923076923076925,13,31,0,0.0,Quickly Footwear,Apparel
+116,4.0,12,35,0,0.0,Ahead Men,Apparel
+117,4.294117647058823,17,47,0,0.0,White Men,Apparel
+118,3.888888888888889,9,31,0,0.0,During Men,Apparel
+119,3.9,10,32,0,0.0,Reflect Kid,Apparel
+120,3.909090909090909,11,34,0,0.0,Society Kid,Apparel
+121,4.166666666666667,6,28,0,0.0,Themselves Footwear,Apparel
+122,4.352941176470588,17,24,1,0.041666666666666664,Attorney Men,Apparel
+123,3.857142857142857,7,41,0,0.0,Anything Footwear,Apparel
+124,4.4,10,25,0,0.0,Act Kid,Apparel
+125,3.5714285714285716,14,39,0,0.0,Increase Women,Apparel
+126,3.909090909090909,11,40,2,0.05,Field Men,Apparel
+127,4.285714285714286,14,46,1,0.021739130434782608,Research Footwear,Apparel
+128,4.285714285714286,14,32,0,0.0,Pretty Kid,Apparel
+129,3.7142857142857144,14,46,0,0.0,Direction Kid,Apparel
+130,3.619047619047619,21,33,0,0.0,Fly Kid,Apparel
+131,4.111111111111111,9,38,1,0.02631578947368421,Spring Kid,Apparel
+132,3.4444444444444446,9,34,0,0.0,Set Men,Apparel
+133,4.3076923076923075,13,36,0,0.0,Actually Kid,Apparel
+134,4.076923076923077,13,40,0,0.0,Democrat Kid,Apparel
+135,4.25,8,40,0,0.0,Road Women,Apparel
+136,4.0625,16,36,0,0.0,Watch Footwear,Apparel
+137,3.875,16,30,0,0.0,Particular Kid,Apparel
+138,4.055555555555555,18,40,0,0.0,By Kid,Apparel
+139,3.95,20,42,1,0.023809523809523808,About Men,Apparel
+140,3.9285714285714284,14,42,1,0.023809523809523808,Fall Footwear,Apparel
+141,3.6363636363636362,11,32,0,0.0,Happen Men,Apparel
+142,3.5555555555555554,9,43,0,0.0,Card Footwear,Apparel
+143,4.166666666666667,12,31,1,0.03225806451612903,Writer Women,Apparel
+144,4.0,16,28,0,0.0,Almost Women,Apparel
+145,3.75,16,44,0,0.0,Unit Men,Apparel
+146,4.176470588235294,17,40,0,0.0,Difficult Women,Apparel
+147,4.25,12,41,0,0.0,Later Women,Apparel
+148,4.166666666666667,12,48,1,0.020833333333333332,Answer Women,Apparel
+149,4.1875,16,32,0,0.0,Move Kid,Apparel
+150,3.923076923076923,13,36,0,0.0,Population Kid,Apparel
+151,3.6666666666666665,18,32,0,0.0,Say Fitnes,Sports & Outdoors
+152,4.555555555555555,9,36,0,0.0,Soon Camping,Sports & Outdoors
+153,3.9,10,33,0,0.0,Feel Cycling,Sports & Outdoors
+154,4.3125,16,36,0,0.0,Attack Cycling,Sports & Outdoors
+155,3.8333333333333335,12,37,0,0.0,Away Camping,Sports & Outdoors
+156,3.933333333333333,15,34,0,0.0,Occur Camping,Sports & Outdoors
+157,3.9285714285714284,14,52,1,0.019230769230769232,First Camping,Sports & Outdoors
+158,3.75,12,40,0,0.0,Produce Cycling,Sports & Outdoors
+159,4.111111111111111,9,38,0,0.0,Positive Camping,Sports & Outdoors
+160,4.071428571428571,14,39,0,0.0,Where Camping,Sports & Outdoors
+161,3.2,10,35,0,0.0,Between Fitnes,Sports & Outdoors
+162,3.6666666666666665,12,37,0,0.0,Do Team Sport,Sports & Outdoors
+163,3.5,18,32,1,0.03125,Ready Cycling,Sports & Outdoors
+164,3.473684210526316,19,36,0,0.0,Great Team Sport,Sports & Outdoors
+165,3.6666666666666665,15,36,0,0.0,Up Cycling,Sports & Outdoors
+166,4.111111111111111,9,40,1,0.025,Power Fitnes,Sports & Outdoors
+167,3.357142857142857,14,31,0,0.0,Practice Fitnes,Sports & Outdoors
+168,4.357142857142857,14,34,0,0.0,Wait Camping,Sports & Outdoors
+169,4.4,10,37,0,0.0,Contain Cycling,Sports & Outdoors
+170,4.0,8,35,0,0.0,Offer Team Sport,Sports & Outdoors
+171,3.875,16,32,0,0.0,Her Camping,Sports & Outdoors
+172,3.8333333333333335,12,30,0,0.0,Half Team Sport,Sports & Outdoors
+173,4.0,13,41,0,0.0,Soon Fitnes,Sports & Outdoors
+174,3.8333333333333335,12,27,0,0.0,Social Cycling,Sports & Outdoors
+175,4.5,10,36,0,0.0,Either Fitnes,Sports & Outdoors
+176,4.0,9,37,1,0.02702702702702703,Where Cycling,Sports & Outdoors
+177,3.857142857142857,7,34,1,0.029411764705882353,Hour Camping,Sports & Outdoors
+178,3.3333333333333335,15,28,0,0.0,Rich Cycling,Sports & Outdoors
+179,4.454545454545454,11,37,0,0.0,Our Camping,Sports & Outdoors
+180,4.153846153846154,13,31,0,0.0,Grow Team Sport,Sports & Outdoors
+181,3.7142857142857144,7,35,0,0.0,Choice Team Sport,Sports & Outdoors
+182,4.4,15,34,0,0.0,Answer Fitnes,Sports & Outdoors
+183,3.642857142857143,14,32,0,0.0,High Camping,Sports & Outdoors
+184,3.888888888888889,9,32,1,0.03125,Important Cycling,Sports & Outdoors
+185,3.5833333333333335,12,33,0,0.0,Avoid Camping,Sports & Outdoors
+186,4.055555555555555,18,48,1,0.020833333333333332,Along Fitnes,Sports & Outdoors
+187,3.789473684210526,19,41,0,0.0,Artist Team Sport,Sports & Outdoors
+188,3.9444444444444446,18,30,0,0.0,Involve Fitnes,Sports & Outdoors
+189,3.5,12,42,0,0.0,Message Team Sport,Sports & Outdoors
+190,3.7142857142857144,14,49,0,0.0,Over Cycling,Sports & Outdoors
+191,4.533333333333333,15,27,1,0.037037037037037035,Yeah Camping,Sports & Outdoors
+192,4.0,10,27,0,0.0,Participant Camping,Sports & Outdoors
+193,4.357142857142857,14,36,0,0.0,Add Camping,Sports & Outdoors
+194,4.181818181818182,11,36,0,0.0,Quickly Fitnes,Sports & Outdoors
+195,3.909090909090909,11,30,0,0.0,After Fitnes,Sports & Outdoors
+196,3.8125,16,37,0,0.0,Information Cycling,Sports & Outdoors
+197,3.4545454545454546,11,35,0,0.0,Own Camping,Sports & Outdoors
+198,4.7272727272727275,11,38,1,0.02631578947368421,Later Cycling,Sports & Outdoors
+199,4.166666666666667,12,52,0,0.0,Yes Fitnes,Sports & Outdoors
+200,4.6,15,31,0,0.0,White Fitnes,Sports & Outdoors
+201,3.888888888888889,9,31,0,0.0,When Supplement,Beauty & Health
+202,3.9375,16,37,0,0.0,Thank Skincare,Beauty & Health
+203,4.090909090909091,11,34,0,0.0,Officer Skincare,Beauty & Health
+204,3.6923076923076925,13,41,0,0.0,Artist Supplement,Beauty & Health
+205,3.5833333333333335,12,30,0,0.0,Back Haircare,Beauty & Health
+206,3.4166666666666665,12,29,1,0.034482758620689655,Office Skincare,Beauty & Health
+207,4.0,14,50,0,0.0,Impact Haircare,Beauty & Health
+208,4.333333333333333,18,36,1,0.027777777777777776,Series Skincare,Beauty & Health
+209,4.181818181818182,11,34,0,0.0,Leg Skincare,Beauty & Health
+210,3.6363636363636362,11,37,0,0.0,Me Haircare,Beauty & Health
+211,4.266666666666667,15,46,0,0.0,Everyone Skincare,Beauty & Health
+212,4.090909090909091,11,36,0,0.0,Another Personal Care,Beauty & Health
+213,4.076923076923077,13,37,0,0.0,Star Supplement,Beauty & Health
+214,3.875,16,36,0,0.0,Safe Skincare,Beauty & Health
+215,4.111111111111111,9,47,0,0.0,Want Supplement,Beauty & Health
+216,3.5454545454545454,11,16,1,0.0625,Effort Supplement,Beauty & Health
+217,3.727272727272727,11,30,1,0.03333333333333333,Measure Skincare,Beauty & Health
+218,3.4166666666666665,12,47,1,0.02127659574468085,Month Supplement,Beauty & Health
+219,4.333333333333333,12,34,1,0.029411764705882353,Example Supplement,Beauty & Health
+220,4.0,8,47,0,0.0,Run Skincare,Beauty & Health
+221,4.416666666666667,12,40,1,0.025,Response Haircare,Beauty & Health
+222,3.3636363636363638,11,40,0,0.0,Car Supplement,Beauty & Health
+223,4.214285714285714,14,48,0,0.0,Sense Supplement,Beauty & Health
+224,4.076923076923077,13,28,0,0.0,Voice Skincare,Beauty & Health
+225,3.25,12,36,0,0.0,Discover Skincare,Beauty & Health
+226,4.416666666666667,12,39,0,0.0,Recognize Skincare,Beauty & Health
+227,3.588235294117647,17,32,0,0.0,Daughter Supplement,Beauty & Health
+228,4.0,11,43,1,0.023255813953488372,Over Skincare,Beauty & Health
+229,3.9,10,24,1,0.041666666666666664,Thus Skincare,Beauty & Health
+230,3.923076923076923,13,39,1,0.02564102564102564,Fight Supplement,Beauty & Health
+231,3.5,12,37,1,0.02702702702702703,Food Personal Care,Beauty & Health
+232,4.166666666666667,12,34,0,0.0,Partner Personal Care,Beauty & Health
+233,3.6666666666666665,12,34,0,0.0,Say Haircare,Beauty & Health
+234,3.5555555555555554,18,32,0,0.0,House Skincare,Beauty & Health
+235,3.75,8,28,0,0.0,Training Personal Care,Beauty & Health
+236,4.181818181818182,11,23,0,0.0,Down Haircare,Beauty & Health
+237,4.266666666666667,15,38,0,0.0,Against Skincare,Beauty & Health
+238,3.8333333333333335,12,38,0,0.0,Able Haircare,Beauty & Health
+239,4.0,16,34,0,0.0,Increase Haircare,Beauty & Health
+240,4.2727272727272725,11,50,0,0.0,Military Supplement,Beauty & Health
+241,4.357142857142857,14,27,0,0.0,Low Personal Care,Beauty & Health
+242,3.933333333333333,15,41,0,0.0,Huge Personal Care,Beauty & Health
+243,3.9411764705882355,17,37,1,0.02702702702702703,Son Personal Care,Beauty & Health
+244,3.5714285714285716,14,34,0,0.0,Thus Supplement,Beauty & Health
+245,3.75,12,39,0,0.0,Throughout Personal Care,Beauty & Health
+246,4.333333333333333,9,40,1,0.025,Close Personal Care,Beauty & Health
+247,4.545454545454546,11,34,0,0.0,Good Haircare,Beauty & Health
+248,3.5714285714285716,14,43,0,0.0,Generation Haircare,Beauty & Health
+249,3.5,6,43,1,0.023255813953488372,Across Skincare,Beauty & Health
+250,4.0,10,39,1,0.02564102564102564,Discover Haircare,Beauty & Health
+251,3.9473684210526314,19,39,0,0.0,College Fiction,Books & Media
+252,4.117647058823529,17,36,1,0.027777777777777776,Property Non-Fiction,Books & Media
+253,4.214285714285714,14,45,0,0.0,Happen Fiction,Books & Media
+254,3.5384615384615383,13,38,0,0.0,Them Children,Books & Media
+255,4.222222222222222,9,42,1,0.023809523809523808,Activity Non-Fiction,Books & Media
+256,4.2,10,21,0,0.0,Baby Non-Fiction,Books & Media
+257,3.4,15,40,0,0.0,Minute Children,Books & Media
+258,4.2,10,36,1,0.027777777777777776,Difference Fiction,Books & Media
+259,3.933333333333333,15,28,0,0.0,Hundred Fiction,Books & Media
+260,3.7777777777777777,9,42,1,0.023809523809523808,Form Media,Books & Media
+261,4.0,8,37,1,0.02702702702702703,Especially Fiction,Books & Media
+262,3.769230769230769,13,42,1,0.023809523809523808,Case Media,Books & Media
+263,4.095238095238095,21,46,1,0.021739130434782608,Way Media,Books & Media
+264,3.8125,16,29,0,0.0,Include Non-Fiction,Books & Media
+265,4.357142857142857,14,35,0,0.0,Create Non-Fiction,Books & Media
+266,4.166666666666667,6,47,0,0.0,Feeling Non-Fiction,Books & Media
+267,3.75,12,38,0,0.0,Born Fiction,Books & Media
+268,4.285714285714286,14,31,0,0.0,Machine Media,Books & Media
+269,3.5555555555555554,9,31,0,0.0,Note Non-Fiction,Books & Media
+270,3.5294117647058822,17,33,1,0.030303030303030304,Environmental Non-Fiction,Books & Media
+271,4.066666666666666,15,34,0,0.0,Create Children,Books & Media
+272,4.538461538461538,13,43,1,0.023255813953488372,Pass Children,Books & Media
+273,4.0,7,30,0,0.0,Ask Children,Books & Media
+274,4.0,12,53,0,0.0,Product Children,Books & Media
+275,4.0,16,39,0,0.0,Culture Children,Books & Media
+276,4.25,12,34,1,0.029411764705882353,Recently Non-Fiction,Books & Media
+277,3.769230769230769,13,42,0,0.0,Your Non-Fiction,Books & Media
+278,4.333333333333333,12,37,0,0.0,Page Fiction,Books & Media
+279,4.111111111111111,18,34,0,0.0,Scientist Non-Fiction,Books & Media
+280,4.052631578947368,19,42,0,0.0,Start Fiction,Books & Media
+281,4.25,12,30,0,0.0,Citizen Non-Fiction,Books & Media
+282,3.6,10,40,0,0.0,Discuss Fiction,Books & Media
+283,4.533333333333333,15,36,0,0.0,Strategy Children,Books & Media
+284,4.133333333333334,15,38,0,0.0,Do Fiction,Books & Media
+285,4.0,20,33,0,0.0,Foot Children,Books & Media
+286,2.933333333333333,15,41,0,0.0,Give Non-Fiction,Books & Media
+287,4.083333333333333,12,37,0,0.0,Total Fiction,Books & Media
+288,4.0,14,39,0,0.0,Beyond Media,Books & Media
+289,3.75,12,33,0,0.0,Available Non-Fiction,Books & Media
+290,3.888888888888889,9,35,0,0.0,Administration Children,Books & Media
+291,3.727272727272727,11,34,0,0.0,Since Non-Fiction,Books & Media
+292,4.0,10,37,0,0.0,Store Fiction,Books & Media
+293,3.8461538461538463,13,43,0,0.0,Almost Non-Fiction,Books & Media
+294,3.8,10,30,0,0.0,Owner Non-Fiction,Books & Media
+295,4.384615384615385,13,34,0,0.0,Among Media,Books & Media
+296,4.0,10,39,0,0.0,Question Non-Fiction,Books & Media
+297,3.6470588235294117,17,39,0,0.0,Want Media,Books & Media
+298,3.5,14,37,0,0.0,Wait Media,Books & Media
+299,3.9411764705882355,17,43,0,0.0,Know Non-Fiction,Books & Media
+300,4.142857142857143,21,43,0,0.0,Those Non-Fiction,Books & Media

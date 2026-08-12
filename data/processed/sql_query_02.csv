@@ -1,0 +1,21 @@
+customer_id,customer_name,email,city,signup_date,completed_orders,lifetime_spend
+611,Tara Holmes,arthurgreene@example.net,Sydney,2021-10-15,3,145169.05
+689,Misty Mcguire,tracynolan@example.net,Toronto,2020-08-25,2,107213.91
+1259,Matthew Perez,xbrooks@example.com,Los Angeles,2023-02-25,2,94519.39
+1217,Virginia Hernandez,kshelton@example.org,Paris,2022-07-07,4,77530.81
+528,Brent Hopkins,petersonmaria@example.com,Vancouver,2023-10-12,6,72405.36
+2445,Virginia Rose,nicoleduran@example.net,Bangkok,2023-11-26,3,72021.09
+1993,Chelsea Austin,leahbarker@example.org,Sydney,2020-04-27,1,70254.39
+1347,Evan Davies,vlewis@example.com,Paris,2020-05-28,2,70236.44
+1533,Lauren Anthony,ymitchell@example.com,Vancouver,2023-10-03,5,59602.71
+1180,Tammy Booth,fieldskimberly@example.com,Mumbai,2022-03-30,5,42127.63
+634,Dr. Samuel Holmes DDS,jevans@example.net,New York,2019-04-09,6,41632.49
+1316,Susan Sanchez,briantaylor@example.net,Bangkok,2024-04-25,5,40678.11
+1357,Ashley Cordova,ubaker@example.org,Singapore,2022-11-28,4,39417.3
+1999,Kayla Fisher,brent67@example.net,Chicago,2019-10-17,6,38890.85
+123,Mary Grimes,wryan@example.com,Chicago,2022-07-30,4,38698.77
+2287,Norma Smith,david88@example.net,Manchester,2023-02-04,4,38640.02
+1455,Mark Lopez,georgeharmon@example.net,,2019-07-07,3,38024.31
+298,Austin Wheeler,tharper@example.org,Mumbai,2019-04-24,2,38003.02
+2255,Melissa Sullivan,jessicamills@example.org,Paris,2020-01-06,2,37956.43
+469,Alicia Roth,larry71@example.org,Vancouver,2022-03-18,5,37892.18

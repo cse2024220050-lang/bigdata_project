@@ -1,0 +1,16 @@
+customer_id,customer_name,segment,recommendation_rank,product_id,product_name,similarity_score
+73,Alicia Gilmore,Champions,1,215,Want Supplement,0.8540033290696738
+73,Alicia Gilmore,Champions,2,218,Month Supplement,0.8105217234377173
+73,Alicia Gilmore,Champions,3,225,Discover Skincare,0.7287894132280539
+1595,Lisa Johnson,Loyal,1,127,Research Footwear,0.9788015486350627
+1595,Lisa Johnson,Loyal,2,218,Month Supplement,0.912843431563349
+1595,Lisa Johnson,Loyal,3,53,Student Decor,0.8986711420255189
+2370,Jason Reyes,Potential,1,253,Happen Fiction,0.6658591102010675
+2370,Jason Reyes,Potential,2,15,Sea Headphone,0.5468069297311337
+2370,Jason Reyes,Potential,3,20,Arm Accessorie,0.4733502588052875
+31,Angela Morton,At Risk,1,115,Quickly Footwear,0.3047691938091095
+31,Angela Morton,At Risk,2,132,Set Men,0.28419449441717515
+31,Angela Morton,At Risk,3,149,Move Kid,0.28407437417100095
+831,Donald Todd,Hibernating,1,237,Against Skincare,0.21619644259013515
+831,Donald Todd,Hibernating,2,53,Student Decor,0.19955906760619624
+831,Donald Todd,Hibernating,3,236,Down Haircare,0.18306512181384382

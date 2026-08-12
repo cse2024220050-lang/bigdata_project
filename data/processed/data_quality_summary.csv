@@ -1,0 +1,9 @@
+issue,before_count,after_count,policy
+Missing customer city,63,0,Impute country mode; retain city_missing flag
+Missing customer age,139,0,"Median within country/gender, then country/global fallback; retain age_missing flag"
+Missing customer gender,115,0,Use Unknown; retain gender_missing flag
+Missing review text,838,0,Keep rating; blank text plus review_text_missing flag
+Invalid review ratings,41,41,Flag and exclude from rating statistics; do not fabricate rating
+Duplicate order item business rows,186,0,Keep first row by business fields; preserve negative quantities as returns
+Product price outliers,3,0,IQR flag; replace analytical price with non-outlier subcategory median; retain raw price and flag
+Legacy raw rows removed/merged,1427,1375,"Remove blank/test rows; deduplicate by normalized email, then name+city, then high-similarity check"

@@ -1,0 +1,6 @@
+product_id,product_name,category,current_stock,recent_daily_demand_rate,mean_30_day_demand,demand_95_low,demand_95_high,stockout_probability,probability_ci_low,probability_ci_high,recommended_reorder_point,recommended_order_quantity
+300,Those Non-Fiction,Books & Media,0,0.03888888888888889,1.1681,0.0,4.0,0.6926,0.683556235463127,0.7016437645368729,3,3
+105,Physical Footwear,Apparel,4,0.06666666666666667,1.9954,0.0,5.0,0.053,0.048608943799038774,0.05739105620096122,5,1
+222,Car Supplement,Beauty & Health,3,0.044444444444444446,1.3215,0.0,4.0,0.0466,0.04246870123200948,0.050731298767990526,4,1
+127,Research Footwear,Apparel,6,0.07222222222222222,2.1787,0.0,5.0,0.007,0.005365895915187775,0.008634104084812225,5,0
+9,Right Laptop,Electronics,5,0.05,1.4859,0.0,4.0,0.0042,0.002932445102727302,0.0054675548972726975,4,0
